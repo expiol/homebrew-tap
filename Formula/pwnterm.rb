@@ -1,26 +1,26 @@
 class Pwnterm < Formula
   desc "Autonomous red-team CLI agent with SQLite attack graph, BOLA matrix, proxy pinning and /remote Kanban"
   homepage "https://pwnterm.sh"
-  version "3.9.0"
+  version "3.9.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/expiol/pwnterm/releases/download/v3.9.0/pwnterm-darwin-arm64"
-      sha256 "1c8512d1f054d1e7e744bb6495dfa9fec01050b08f4ba9f2c892ae1f686645dc"
+      url "https://github.com/expiol/pwnterm/releases/download/v3.9.1/pwnterm-darwin-arm64"
+      sha256 "c3057657adca72dfd688945da859ecace285aef41639da78563e7ec7fd75b9a9"
     else
-      url "https://github.com/expiol/pwnterm/releases/download/v3.9.0/pwnterm-darwin-amd64"
-      sha256 "ec29a20c1fafc21f36555c333bacf3b98926171c11a45fdccff54c84d5cf153e"
+      url "https://github.com/expiol/pwnterm/releases/download/v3.9.1/pwnterm-darwin-amd64"
+      sha256 "e339c6a09b57eede39ac23a71aa1d37c0d5af93ec86e6c003ad09259eee35c0b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/expiol/pwnterm/releases/download/v3.9.0/pwnterm-linux-arm64"
-      sha256 "eae770056da07148da7ac83c905b12b39a1298c087feb3a2223979e927c9caa5"
+      url "https://github.com/expiol/pwnterm/releases/download/v3.9.1/pwnterm-linux-arm64"
+      sha256 "9ca7063ae2953304c28edffdf519369bf13823ae53ccd3eeeb1414f14737116f"
     else
-      url "https://github.com/expiol/pwnterm/releases/download/v3.9.0/pwnterm-linux-amd64"
-      sha256 "79f6407ace5c54f5319675e9e754a11c15168afe40518e3f841d058557173a9c"
+      url "https://github.com/expiol/pwnterm/releases/download/v3.9.1/pwnterm-linux-amd64"
+      sha256 "13da4de0b481c20b57b67fe7daaae552f5f97ac13b20f2c786cb92ae297a2606"
     end
   end
 
